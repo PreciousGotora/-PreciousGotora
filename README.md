@@ -106,7 +106,7 @@ Microsoft Excel:
 # Business Value
 Emergency departments face increasing demand while striving to meet the NHS constitutional standard of seeing and treating patients within four hours. Understanding how attendance volumes influence performance can help identify operational pressures, benchmark provider efficiency, and support data-driven decision-making.
 
-# Skills Deemostrated
+# Skills Demostrated
 1. Data Cleaning and Preparation
 2. Microsoft Excel Pivot Tables
 3. Data Visualization
