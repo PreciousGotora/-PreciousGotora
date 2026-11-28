@@ -97,6 +97,10 @@ Microsoft Excel:
 
 -The spread in performance indicates notable differences in operational efficiency and service delivery across providers.
 
+## 3. Demand vs Performance Relationship
+
+-Higher Attendances does not consistently associate with lower 4-hour performance. While the plot showed a weak negative trend, most high volume trusts ( above 25000 attendances) sit below 80% performance- there is a wide variation among small and medium trusts, with several lower- attendance providers performing worse than much busier trusts.
+
 ## Benchmarking Against the NHS Standard
 
 -The 95% target served as an effective benchmark for comparing provider performance.
