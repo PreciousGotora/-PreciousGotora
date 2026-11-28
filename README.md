@@ -118,13 +118,13 @@ Emergency departments face increasing demand while striving to meet the NHS cons
 
 # Author
 
-Precious Tinashe Gotora
+Aspiring Healthcare Data Analyst
 
-Aspiring Healthcare Data Analyst | Microsoft Excel | Power BI | Python Analyst
+Skills: Microsoft Excel, Power BI, Python, SQL, Healthcare Analytics, Data Visualization and KPI Reporting
 
 # License
 This project uses publicly available NHS England data for educational and portfolio purposes.
 
-NHSB England data is available under the open Government License (OGL).
+NHS England data is available under the open Government License (OGL).
 
 
